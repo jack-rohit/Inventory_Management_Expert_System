@@ -1,0 +1,97 @@
+product_id,sku,product_name,description,oem_number,category,supplier_id,unit_cost,default_markup,unit,status,data_source
+PROD-0001,DEMO-0001,Brake Cleaner 01,Demo automotive consumables item for inventory planning,OEM-000001,Automotive Consumables,SUP-SAFE,1.0,0.0,each,Active,Synthetic demo data
+PROD-0002,DEMO-0002,Thread Locker 02,Demo automotive consumables item for inventory planning,OEM-000002,Automotive Consumables,SUP-MOTO,2.0,0.0,each,Active,Synthetic demo data
+PROD-0003,DEMO-0003,Panel Wipe 03,Demo automotive consumables item for inventory planning,OEM-000003,Automotive Consumables,SUP-SAFE,5.0,0.0,each,Active,Synthetic demo data
+PROD-0004,DEMO-0004,Seam Sealer 04,Demo automotive consumables item for inventory planning,OEM-000004,Automotive Consumables,SUP-SAFE,10.0,0.0,each,Active,Synthetic demo data
+PROD-0005,DEMO-0005,Adhesive 05,Demo automotive consumables item for inventory planning,OEM-000005,Automotive Consumables,SUP-WURTH,20.0,0.0,each,Active,Synthetic demo data
+PROD-0006,DEMO-0006,Masking Tape 06,Demo automotive consumables item for inventory planning,OEM-000006,Automotive Consumables,SUP-MOTO,1.0,0.0,each,Active,Synthetic demo data
+PROD-0007,DEMO-0007,Polishing Compound 07,Demo automotive consumables item for inventory planning,OEM-000007,Automotive Consumables,SUP-SAFE,2.0,0.0,each,Active,Synthetic demo data
+PROD-0008,DEMO-0008,Rust Protection 08,Demo automotive consumables item for inventory planning,OEM-000008,Automotive Consumables,SUP-WURTH,5.0,0.0,each,Active,Synthetic demo data
+PROD-0009,DEMO-0009,Assembly Paste 09,Demo automotive consumables item for inventory planning,OEM-000009,Automotive Consumables,SUP-SAFE,10.0,0.0,each,Active,Synthetic demo data
+PROD-0010,DEMO-0010,Workshop Lubricant 10,Demo automotive consumables item for inventory planning,OEM-000010,Automotive Consumables,SUP-AUTO,20.0,0.0,each,Active,Synthetic demo data
+PROD-0011,DEMO-0011,Brake Cleaner 11,Demo automotive consumables item for inventory planning,OEM-000011,Automotive Consumables,SUP-AUTO,1.0,0.0,each,Active,Synthetic demo data
+PROD-0012,DEMO-0012,Thread Locker 12,Demo automotive consumables item for inventory planning,OEM-000012,Automotive Consumables,SUP-MOTO,2.0,0.0,each,Active,Synthetic demo data
+PROD-0013,DEMO-0013,Panel Wipe 13,Demo automotive consumables item for inventory planning,OEM-000013,Automotive Consumables,SUP-MOTO,5.0,0.0,each,Active,Synthetic demo data
+PROD-0014,DEMO-0014,Seam Sealer 14,Demo automotive consumables item for inventory planning,OEM-000014,Automotive Consumables,SUP-INDUS,10.0,0.0,each,Active,Synthetic demo data
+PROD-0015,DEMO-0015,Adhesive 15,Demo automotive consumables item for inventory planning,OEM-000015,Automotive Consumables,SUP-INDUS,20.0,0.0,each,Active,Synthetic demo data
+PROD-0016,DEMO-0016,Masking Tape 16,Demo automotive consumables item for inventory planning,OEM-000016,Automotive Consumables,SUP-INDUS,1.0,0.0,each,Active,Synthetic demo data
+PROD-0017,DEMO-0017,Hex Bolt 01,Demo fasteners item for inventory planning,OEM-000017,Fasteners,SUP-SAFE,2.0,0.0,each,Active,Synthetic demo data
+PROD-0018,DEMO-0018,Flange Nut 02,Demo fasteners item for inventory planning,OEM-000018,Fasteners,SUP-INDUS,5.0,0.0,each,Active,Synthetic demo data
+PROD-0019,DEMO-0019,Washer Set 03,Demo fasteners item for inventory planning,OEM-000019,Fasteners,SUP-AUTO,10.0,0.0,each,Active,Synthetic demo data
+PROD-0020,DEMO-0020,Self-Tapping Screw 04,Demo fasteners item for inventory planning,OEM-000020,Fasteners,SUP-INDUS,20.0,0.0,each,Active,Synthetic demo data
+PROD-0021,DEMO-0021,Rivet 05,Demo fasteners item for inventory planning,OEM-000021,Fasteners,SUP-AUTO,1.0,0.0,each,Active,Synthetic demo data
+PROD-0022,DEMO-0022,Clip Fastener 06,Demo fasteners item for inventory planning,OEM-000022,Fasteners,SUP-AUTO,2.0,0.0,each,Active,Synthetic demo data
+PROD-0023,DEMO-0023,Threaded Rod 07,Demo fasteners item for inventory planning,OEM-000023,Fasteners,SUP-AUTO,5.0,0.0,each,Active,Synthetic demo data
+PROD-0024,DEMO-0024,Lock Nut 08,Demo fasteners item for inventory planning,OEM-000024,Fasteners,SUP-SAFE,10.0,0.0,each,Active,Synthetic demo data
+PROD-0025,DEMO-0025,Panel Clip 09,Demo fasteners item for inventory planning,OEM-000025,Fasteners,SUP-INDUS,20.0,0.0,each,Active,Synthetic demo data
+PROD-0026,DEMO-0026,Screw Assortment 10,Demo fasteners item for inventory planning,OEM-000026,Fasteners,SUP-WURTH,1.0,0.0,each,Active,Synthetic demo data
+PROD-0027,DEMO-0027,Hex Bolt 11,Demo fasteners item for inventory planning,OEM-000027,Fasteners,SUP-INDUS,2.0,0.0,each,Active,Synthetic demo data
+PROD-0028,DEMO-0028,Flange Nut 12,Demo fasteners item for inventory planning,OEM-000028,Fasteners,SUP-INDUS,5.0,0.0,each,Active,Synthetic demo data
+PROD-0029,DEMO-0029,Washer Set 13,Demo fasteners item for inventory planning,OEM-000029,Fasteners,SUP-AUTO,10.0,0.0,each,Active,Synthetic demo data
+PROD-0030,DEMO-0030,Self-Tapping Screw 14,Demo fasteners item for inventory planning,OEM-000030,Fasteners,SUP-SAFE,20.0,0.0,each,Active,Synthetic demo data
+PROD-0031,DEMO-0031,Rivet 15,Demo fasteners item for inventory planning,OEM-000031,Fasteners,SUP-INDUS,1.0,0.0,each,Active,Synthetic demo data
+PROD-0032,DEMO-0032,Clip Fastener 16,Demo fasteners item for inventory planning,OEM-000032,Fasteners,SUP-SAFE,2.0,0.0,each,Active,Synthetic demo data
+PROD-0033,DEMO-0033,Cable Tie 01,Demo electrical item for inventory planning,OEM-000033,Electrical,SUP-SAFE,5.0,0.0,each,Active,Synthetic demo data
+PROD-0034,DEMO-0034,Fuse Kit 02,Demo electrical item for inventory planning,OEM-000034,Electrical,SUP-INDUS,10.0,0.0,each,Active,Synthetic demo data
+PROD-0035,DEMO-0035,Connector Set 03,Demo electrical item for inventory planning,OEM-000035,Electrical,SUP-WURTH,20.0,0.0,each,Active,Synthetic demo data
+PROD-0036,DEMO-0036,Insulation Tape 04,Demo electrical item for inventory planning,OEM-000036,Electrical,SUP-AUTO,1.0,0.0,each,Active,Synthetic demo data
+PROD-0037,DEMO-0037,Terminal 05,Demo electrical item for inventory planning,OEM-000037,Electrical,SUP-WURTH,2.0,0.0,each,Active,Synthetic demo data
+PROD-0038,DEMO-0038,Wire Loom 06,Demo electrical item for inventory planning,OEM-000038,Electrical,SUP-INDUS,5.0,0.0,each,Active,Synthetic demo data
+PROD-0039,DEMO-0039,Relay 07,Demo electrical item for inventory planning,OEM-000039,Electrical,SUP-INDUS,10.0,0.0,each,Active,Synthetic demo data
+PROD-0040,DEMO-0040,Heat Shrink Tube 08,Demo electrical item for inventory planning,OEM-000040,Electrical,SUP-INDUS,20.0,0.0,each,Active,Synthetic demo data
+PROD-0041,DEMO-0041,Electrical Cleaner 09,Demo electrical item for inventory planning,OEM-000041,Electrical,SUP-SAFE,1.0,0.0,each,Active,Synthetic demo data
+PROD-0042,DEMO-0042,Wiring Clip 10,Demo electrical item for inventory planning,OEM-000042,Electrical,SUP-SAFE,2.0,0.0,each,Active,Synthetic demo data
+PROD-0043,DEMO-0043,Cable Tie 11,Demo electrical item for inventory planning,OEM-000043,Electrical,SUP-INDUS,5.0,0.0,each,Active,Synthetic demo data
+PROD-0044,DEMO-0044,Fuse Kit 12,Demo electrical item for inventory planning,OEM-000044,Electrical,SUP-INDUS,10.0,0.0,each,Active,Synthetic demo data
+PROD-0045,DEMO-0045,Connector Set 13,Demo electrical item for inventory planning,OEM-000045,Electrical,SUP-INDUS,20.0,0.0,each,Active,Synthetic demo data
+PROD-0046,DEMO-0046,Insulation Tape 14,Demo electrical item for inventory planning,OEM-000046,Electrical,SUP-WURTH,1.0,0.0,each,Active,Synthetic demo data
+PROD-0047,DEMO-0047,Terminal 15,Demo electrical item for inventory planning,OEM-000047,Electrical,SUP-SAFE,2.0,0.0,each,Active,Synthetic demo data
+PROD-0048,DEMO-0048,Wire Loom 16,Demo electrical item for inventory planning,OEM-000048,Electrical,SUP-AUTO,5.0,0.0,each,Active,Synthetic demo data
+PROD-0049,DEMO-0049,Nitrile Gloves 01,Demo safety item for inventory planning,OEM-000049,Safety,SUP-MOTO,10.0,0.0,each,Active,Synthetic demo data
+PROD-0050,DEMO-0050,Safety Glasses 02,Demo safety item for inventory planning,OEM-000050,Safety,SUP-WURTH,20.0,0.0,each,Active,Synthetic demo data
+PROD-0051,DEMO-0051,Dust Mask 03,Demo safety item for inventory planning,OEM-000051,Safety,SUP-SAFE,1.0,0.0,each,Active,Synthetic demo data
+PROD-0052,DEMO-0052,Ear Protection 04,Demo safety item for inventory planning,OEM-000052,Safety,SUP-INDUS,2.0,0.0,each,Active,Synthetic demo data
+PROD-0053,DEMO-0053,Hi-Vis Vest 05,Demo safety item for inventory planning,OEM-000053,Safety,SUP-MOTO,5.0,0.0,each,Active,Synthetic demo data
+PROD-0054,DEMO-0054,Face Shield 06,Demo safety item for inventory planning,OEM-000054,Safety,SUP-AUTO,10.0,0.0,each,Active,Synthetic demo data
+PROD-0055,DEMO-0055,Absorbent Pad 07,Demo safety item for inventory planning,OEM-000055,Safety,SUP-WURTH,20.0,0.0,each,Active,Synthetic demo data
+PROD-0056,DEMO-0056,Safety Sign 08,Demo safety item for inventory planning,OEM-000056,Safety,SUP-INDUS,1.0,0.0,each,Active,Synthetic demo data
+PROD-0057,DEMO-0057,Protective Sleeve 09,Demo safety item for inventory planning,OEM-000057,Safety,SUP-AUTO,2.0,0.0,each,Active,Synthetic demo data
+PROD-0058,DEMO-0058,First Aid Refill 10,Demo safety item for inventory planning,OEM-000058,Safety,SUP-MOTO,5.0,0.0,each,Active,Synthetic demo data
+PROD-0059,DEMO-0059,Nitrile Gloves 11,Demo safety item for inventory planning,OEM-000059,Safety,SUP-MOTO,10.0,0.0,each,Active,Synthetic demo data
+PROD-0060,DEMO-0060,Safety Glasses 12,Demo safety item for inventory planning,OEM-000060,Safety,SUP-INDUS,20.0,0.0,each,Active,Synthetic demo data
+PROD-0061,DEMO-0061,Dust Mask 13,Demo safety item for inventory planning,OEM-000061,Safety,SUP-WURTH,1.0,0.0,each,Active,Synthetic demo data
+PROD-0062,DEMO-0062,Ear Protection 14,Demo safety item for inventory planning,OEM-000062,Safety,SUP-MOTO,2.0,0.0,each,Active,Synthetic demo data
+PROD-0063,DEMO-0063,Hi-Vis Vest 15,Demo safety item for inventory planning,OEM-000063,Safety,SUP-AUTO,5.0,0.0,each,Active,Synthetic demo data
+PROD-0064,DEMO-0064,Face Shield 16,Demo safety item for inventory planning,OEM-000064,Safety,SUP-MOTO,10.0,0.0,each,Active,Synthetic demo data
+PROD-0065,DEMO-0065,Socket Set 01,Demo tools item for inventory planning,OEM-000065,Tools,SUP-INDUS,20.0,0.0,each,Active,Synthetic demo data
+PROD-0066,DEMO-0066,Trim Removal Tool 02,Demo tools item for inventory planning,OEM-000066,Tools,SUP-WURTH,1.0,0.0,each,Active,Synthetic demo data
+PROD-0067,DEMO-0067,Torque Bit Set 03,Demo tools item for inventory planning,OEM-000067,Tools,SUP-AUTO,2.0,0.0,each,Active,Synthetic demo data
+PROD-0068,DEMO-0068,Hand Riveter 04,Demo tools item for inventory planning,OEM-000068,Tools,SUP-AUTO,5.0,0.0,each,Active,Synthetic demo data
+PROD-0069,DEMO-0069,Panel Tool 05,Demo tools item for inventory planning,OEM-000069,Tools,SUP-INDUS,10.0,0.0,each,Active,Synthetic demo data
+PROD-0070,DEMO-0070,Measuring Gauge 06,Demo tools item for inventory planning,OEM-000070,Tools,SUP-SAFE,20.0,0.0,each,Active,Synthetic demo data
+PROD-0071,DEMO-0071,Inspection Mirror 07,Demo tools item for inventory planning,OEM-000071,Tools,SUP-AUTO,1.0,0.0,each,Active,Synthetic demo data
+PROD-0072,DEMO-0072,Pliers 08,Demo tools item for inventory planning,OEM-000072,Tools,SUP-AUTO,2.0,0.0,each,Active,Synthetic demo data
+PROD-0073,DEMO-0073,Torque Wrench 09,Demo tools item for inventory planning,OEM-000073,Tools,SUP-WURTH,5.0,0.0,each,Active,Synthetic demo data
+PROD-0074,DEMO-0074,Applicator Gun 10,Demo tools item for inventory planning,OEM-000074,Tools,SUP-INDUS,10.0,0.0,each,Active,Synthetic demo data
+PROD-0075,DEMO-0075,Socket Set 11,Demo tools item for inventory planning,OEM-000075,Tools,SUP-WURTH,20.0,0.0,each,Active,Synthetic demo data
+PROD-0076,DEMO-0076,Trim Removal Tool 12,Demo tools item for inventory planning,OEM-000076,Tools,SUP-SAFE,1.0,0.0,each,Active,Synthetic demo data
+PROD-0077,DEMO-0077,Torque Bit Set 13,Demo tools item for inventory planning,OEM-000077,Tools,SUP-SAFE,2.0,0.0,each,Active,Synthetic demo data
+PROD-0078,DEMO-0078,Hand Riveter 14,Demo tools item for inventory planning,OEM-000078,Tools,SUP-INDUS,5.0,0.0,each,Active,Synthetic demo data
+PROD-0079,DEMO-0079,Panel Tool 15,Demo tools item for inventory planning,OEM-000079,Tools,SUP-WURTH,10.0,0.0,each,Active,Synthetic demo data
+PROD-0080,DEMO-0080,Measuring Gauge 16,Demo tools item for inventory planning,OEM-000080,Tools,SUP-WURTH,20.0,0.0,each,Active,Synthetic demo data
+PROD-0081,DEMO-0081,Microfibre Cloth 01,Demo cleaning & maintenance item for inventory planning,OEM-000081,Cleaning & Maintenance,SUP-SAFE,1.0,0.0,each,Active,Synthetic demo data
+PROD-0082,DEMO-0082,Degreaser 02,Demo cleaning & maintenance item for inventory planning,OEM-000082,Cleaning & Maintenance,SUP-SAFE,2.0,0.0,each,Active,Synthetic demo data
+PROD-0083,DEMO-0083,Surface Cleaner 03,Demo cleaning & maintenance item for inventory planning,OEM-000083,Cleaning & Maintenance,SUP-MOTO,5.0,0.0,each,Active,Synthetic demo data
+PROD-0084,DEMO-0084,Detailing Brush 04,Demo cleaning & maintenance item for inventory planning,OEM-000084,Cleaning & Maintenance,SUP-MOTO,10.0,0.0,each,Active,Synthetic demo data
+PROD-0085,DEMO-0085,Shop Towel 05,Demo cleaning & maintenance item for inventory planning,OEM-000085,Cleaning & Maintenance,SUP-SAFE,20.0,0.0,each,Active,Synthetic demo data
+PROD-0086,DEMO-0086,Glass Cleaner 06,Demo cleaning & maintenance item for inventory planning,OEM-000086,Cleaning & Maintenance,SUP-WURTH,1.0,0.0,each,Active,Synthetic demo data
+PROD-0087,DEMO-0087,Cleaning Pad 07,Demo cleaning & maintenance item for inventory planning,OEM-000087,Cleaning & Maintenance,SUP-MOTO,2.0,0.0,each,Active,Synthetic demo data
+PROD-0088,DEMO-0088,Wash Sponge 08,Demo cleaning & maintenance item for inventory planning,OEM-000088,Cleaning & Maintenance,SUP-SAFE,5.0,0.0,each,Active,Synthetic demo data
+PROD-0089,DEMO-0089,Maintenance Spray 09,Demo cleaning & maintenance item for inventory planning,OEM-000089,Cleaning & Maintenance,SUP-AUTO,10.0,0.0,each,Active,Synthetic demo data
+PROD-0090,DEMO-0090,Absorbent Granules 10,Demo cleaning & maintenance item for inventory planning,OEM-000090,Cleaning & Maintenance,SUP-AUTO,20.0,0.0,each,Active,Synthetic demo data
+PROD-0091,DEMO-0091,Microfibre Cloth 11,Demo cleaning & maintenance item for inventory planning,OEM-000091,Cleaning & Maintenance,SUP-WURTH,1.0,0.0,each,Active,Synthetic demo data
+PROD-0092,DEMO-0092,Degreaser 12,Demo cleaning & maintenance item for inventory planning,OEM-000092,Cleaning & Maintenance,SUP-SAFE,2.0,0.0,each,Active,Synthetic demo data
+PROD-0093,DEMO-0093,Surface Cleaner 13,Demo cleaning & maintenance item for inventory planning,OEM-000093,Cleaning & Maintenance,SUP-INDUS,5.0,0.0,each,Active,Synthetic demo data
+PROD-0094,DEMO-0094,Detailing Brush 14,Demo cleaning & maintenance item for inventory planning,OEM-000094,Cleaning & Maintenance,SUP-SAFE,10.0,0.0,each,Active,Synthetic demo data
+PROD-0095,DEMO-0095,Shop Towel 15,Demo cleaning & maintenance item for inventory planning,OEM-000095,Cleaning & Maintenance,SUP-MOTO,20.0,0.0,each,Active,Synthetic demo data
+PROD-0096,DEMO-0096,Glass Cleaner 16,Demo cleaning & maintenance item for inventory planning,OEM-000096,Cleaning & Maintenance,SUP-SAFE,1.0,0.0,each,Active,Synthetic demo data

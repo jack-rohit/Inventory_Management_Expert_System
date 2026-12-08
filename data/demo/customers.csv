@@ -1,0 +1,7 @@
+customer_id,customer_name,brand,address,city,state,postal_code,country,email,phone,markup_percent,status,source_type
+CUST-HYU,Hyundai Body Shop - Demo,Hyundai,804 Sample Industrial Road,Pune,Maharashtra,782547,India,inventory.hyundai@example.test,+91-9000011867,0.0,Active,Synthetic demo data
+CUST-TAT,Tata Body Shop - Demo,Tata,495 Sample Industrial Road,Mumbai,Maharashtra,594987,India,inventory.tata@example.test,+91-9000040333,0.0,Active,Synthetic demo data
+CUST-KIA,Kia Service Centre - Demo,Kia,151 Sample Industrial Road,Bengaluru,Karnataka,713933,India,inventory.kia@example.test,+91-9000076307,0.0,Active,Synthetic demo data
+CUST-MG,MG Body Shop - Demo,MG,648 Sample Industrial Road,Hyderabad,Telangana,617397,India,inventory.mg@example.test,+91-9000013546,0.0,Active,Synthetic demo data
+CUST-MAR,Maruti Service Centre - Demo,Maruti,59 Sample Industrial Road,Nashik,Maharashtra,791046,India,inventory.maruti@example.test,+91-9000031038,0.0,Active,Synthetic demo data
+CUST-SUZ,Suzuki Body Shop - Demo,Suzuki,401 Sample Industrial Road,Chennai,Tamil Nadu,756361,India,inventory.suzuki@example.test,+91-9000038176,0.0,Active,Synthetic demo data

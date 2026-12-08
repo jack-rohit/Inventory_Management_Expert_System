@@ -1,0 +1,6 @@
+supplier_id,supplier_name,contact_name,email,phone,lead_time_days,city,status,source_type
+SUP-WURTH,Wurth India Limited,Demo Supplier Contact,support@wurth.example,+91-20-0000-0001,7,Pune,Active,Synthetic demo data
+SUP-AUTO,AutoParts India,Demo Supplier Contact,sales@autoparts.example,+91-20-0000-0002,5,Mumbai,Active,Synthetic demo data
+SUP-MOTO,MotoSupply Wholesale,Demo Supplier Contact,orders@motosupply.example,+91-80-0000-0003,9,Bengaluru,Active,Synthetic demo data
+SUP-INDUS,Industrial Fasteners Co.,Demo Supplier Contact,sales@fasteners.example,+91-40-0000-0004,12,Hyderabad,Active,Synthetic demo data
+SUP-SAFE,SafeWork Supplies,Demo Supplier Contact,help@safework.example,+91-44-0000-0005,4,Chennai,Active,Synthetic demo data

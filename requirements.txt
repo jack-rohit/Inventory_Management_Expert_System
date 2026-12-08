@@ -1,0 +1,18 @@
+streamlit>=1.40,<2.0
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scikit-learn>=1.5,<2.0
+statsmodels>=0.14,<1.0
+plotly>=5.24,<7.0
+openpyxl>=3.1,<4.0
+pytest>=8.0,<10.0
+pypdf>=4.0,<7.0  # used by tests to inspect generated PDFs
+
+# Optional external customer database connectivity
+SQLAlchemy>=2.0,<3.0
+psycopg[binary]>=3.2,<4.0
+PyMySQL>=1.1,<2.0
+pyodbc>=5.1,<6.0
+
+# PDF report generation
+reportlab>=4.2,<5.0

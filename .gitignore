@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+outputs/*
+!outputs/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# Database files (if not intended for GitHub)
+*.db
+*.sqlite3
+data/inventory_expert_system.db
+data/inventory_expert_system.db-shm
+data/inventory_expert_system.db-wal
+# VS Code
+.vscode/
