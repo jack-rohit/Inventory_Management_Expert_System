@@ -1,4 +1,4 @@
-# Inventra AI v3.2 - THE INVENTORY INTELLIGENCE
+# Inventra AI - THE INVENTORY INTELLIGENCE
 
 ## v3.2 manager experience and procurement update
 - Inventory Intelligence now presents short business statuses such as **Order Now**, **Review Stock**, **Review Excess**, **Check Data** and **Sufficient Stock**. Product-level explanations and demand outlook are tucked into a collapsed details panel; technical model comparisons remain Admin-only.
@@ -16,29 +16,6 @@
 - Earlier releases grouped selected products into one PO per body shop, even when suppliers differed. v3.2 now splits POs by body shop and supplier.
 - **Inventory Intelligence workbench tabs:** Actions & Forecast, Replenishment, Health & Risk, Scenario Simulation, Human Approval, Copilot, and Traditional vs Intelligence, with calculation summaries and explicit prototype limitations.
 - See `CHANGELOG_v3.0.md` for details.
-
-## v2.9.1 update (historical behavior)
-- Earlier releases grouped products by body shop. See v3.2 for the current supplier-specific grouping rule. Different body shops remain separate.
-
-## v2.9 updates
-- **Multi-line manual purchase orders:** build one PO with as many products as needed (search, tick, add, repeat), edit draft POs (add/change/remove lines).
-- **Bulk workflow:** select many POs and Submit for approval, Approve (segregation of duties for Managers), Return to Draft or Cancel; receive all outstanding lines at once.
-- **Pack size and MOQ:** order quantities are rounded up automatically on every PO path, with previews of each adjustment.
-- **GST:** product GST rate and HSN, supplier/body-shop GSTIN and state, CGST+SGST or IGST, GST summary by rate and amount in words on PO and repair invoice PDFs (TAX INVOICE when the body-shop GSTIN is recorded).
-- See `CHANGELOG_v2.9.md` for details.
-
-## v2.8 updates (historical behavior)
-- Earlier versions grouped multiple products into one PO per body shop. The current v3.2 rule creates one PO per body shop and supplier.
-- Live preview of the POs that will be created, optional merge into an existing open Draft PO, and PDF/ZIP download of created POs.
-- New supplier-facing **Purchase Order PDF**; rebuilt **Repair Invoice PDF** with wrapped text, repeated headers, multi-page flow and "Page X of Y".
-- See `CHANGELOG_v2.8.md` for details.
-
-
-## v2.6 updates
-- One-table below-minimum selection with checkboxes and reliable grouped draft purchase-order creation.
-- Repair invoice history with customer, repair-order, supplier and consumed-item details, plus PDF and Excel exports.
-- PDF and Excel exports for key inventory, procurement, usage and transaction reports.
-- See `CHANGELOG_v2.6.md` for details.
 
 ## Project overview
 
@@ -239,22 +216,6 @@ Inventory_Management_Expert_System_AI/
 - Mean/median/mode imputation is optional and must be justified by the data field. Do not infer physical stock quantities or product-specific stock policies without business approval.
 - Inventory values imported from duplicate source lines require reconciliation. The importer deliberately does not sum repeated on-hand values.
 - Supplier ordering, insurer submission, live supplier APIs, email/SMS notifications and multi-user production hosting are outside this academic prototype.
-
-
-## v2.4 user experience update
-
-The AI Recommendations page is now presented as **Inventory Intelligence**. Managers see plain-language recommended actions and a simple demand outlook. Admins can expand the advanced technical analysis to inspect forecasting model comparison metrics. The demand outlook is clearly identified as an estimate, and the live replenishment rules are not described as using the selected forecast model unless that integration is implemented. See `CHANGELOG_v2.4.md`.
-
-
-## v2.5 navigation update
-The sidebar is now grouped into Workspace, Inventory, Procurement, Repair Operations, Inventory Intelligence, Reports & Alerts, Administration, and Help & Documentation. **Products Below Minimum** is a standalone Inventory page, separate from repair/product usage. **Purchase Orders & Goods Receipt** is the procurement workspace, while **Repair Invoices & Product Usage** contains repair consumption and invoice history. Menu visibility follows the existing Admin, Manager and Technician role restrictions. See `CHANGELOG_v2.5.md`.
-
-
-## v2.7 — Inventory Intelligence ordering and data cleaning
-
-Admins and Managers can now select recommended items directly from **Inventory Intelligence** and create draft purchase orders without navigating to the below-minimum screen. The order service groups selected lines into one multi-item PO for each body-shop + supplier combination.
-
-Relational workbook import normalizes null-like values across imported sheets and supports mean/median/mode imputation for eligible numeric fields and mode imputation for eligible categorical fields. IDs, foreign keys, dates and transaction references are not fabricated. The optional **Treat zero On-Hand Qty as missing** setting is disabled by default: a measured zero is normally a real stockout, not missing data. Enable it only if the source system uses zero to mean unreported stock.
 
 ## Run InventraAI locally
 
